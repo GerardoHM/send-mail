@@ -1,4 +1,4 @@
-package org.buroempresas.enviarcorreo.logging;
+package org.buroempresas.sendmail.logging;
 
 import java.util.Date;
 import java.util.logging.Formatter;
